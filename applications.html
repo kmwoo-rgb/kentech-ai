@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>에너지AI 응용 | KENTECH 에너지AI연구소</title>
+  <meta name="description" content="AI 기술을 에너지 현장의 실제 문제에 적용합니다.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/kentech_symbol.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#020b18">
+  <link rel="stylesheet" href="css/style.css?v=202612091400">
+</head>
+<body>
+
+  <div id="site-header"></div>
+  <div id="site-subhead"></div>
+
+  <main id="main" class="page">
+    <div class="container page-wrap">
+      <aside id="site-lnb"></aside>
+      <div class="page-content">
+      <div class="content">
+        <section class="app-detail reveal" id="forecast">
+          <div class="app-visual" aria-hidden="true">
+            <svg viewBox="0 0 520 330" preserveAspectRatio="xMidYMid meet">
+              <line class="c-grid" x1="0" y1="60" x2="520" y2="60"></line><line class="c-grid" x1="0" y1="140" x2="520" y2="140"></line><line class="c-grid" x1="0" y1="220" x2="520" y2="220"></line><line class="c-grid" x1="0" y1="300" x2="520" y2="300"></line>
+              <path class="c-band" d="M330 150 C370 90 410 70 460 90 S510 170 520 200 L520 290 C500 270 470 200 440 180 S370 220 330 180 Z"></path>
+              <path class="c-actual" d="M0 290 C40 288 70 280 100 250 S150 120 190 100 S250 120 280 150 S315 170 330 165"></path>
+              <path class="c-fore" d="M330 165 C370 130 410 115 450 130 S505 220 520 245"></path>
+              <line class="c-now" x1="330" y1="20" x2="330" y2="300"></line>
+              <circle class="c-dot" cx="330" cy="165" r="7"></circle>
+              <text class="c-label strong" x="340" y="34">NOW</text>
+            </svg>
+          </div>
+          <div>
+            <span class="card-tag">01 · Forecasting</span>
+            <h2>태양광 발전량 · 기상 · 수요 예측</h2>
+            <p>재생에너지는 날씨에 따라 발전량이 크게 달라지기 때문에, 정확한 예측이 곧 안정적인 계통 운영의 출발점입니다. 시계열 딥러닝과 트랜스포머, 다변량 시계열 파운데이션 모델(TSFM)로 태양광 발전량과 기상, 전력 수요를 예측하고, 예측의 불확실성까지 함께 제시하는 기술을 연구합니다.</p>
+            <ul class="chip-list"><li>PV Generation</li><li>Weather</li><li>Load Forecasting</li><li>TSFM</li><li>Uncertainty</li></ul>
+          </div>
+        </section>
+
+        <section class="app-detail reveal" id="ev">
+          <div class="app-visual" aria-hidden="true">
+            <svg viewBox="0 0 520 330" preserveAspectRatio="xMidYMid meet">
+              <line class="c-grid" x1="0" y1="300" x2="520" y2="300"></line>
+              <rect class="c-bar" x="14" y="200" width="44" height="100" rx="6"></rect>
+              <rect class="c-bar" x="78" y="170" width="44" height="130" rx="6"></rect>
+              <rect class="c-bar hot" x="142" y="120" width="44" height="180" rx="6"></rect>
+              <rect class="c-bar hot" x="206" y="110" width="44" height="190" rx="6"></rect>
+              <rect class="c-bar" x="270" y="150" width="44" height="150" rx="6"></rect>
+              <rect class="c-bar" x="334" y="160" width="44" height="140" rx="6"></rect>
+              <rect class="c-bar hot" x="398" y="125" width="44" height="175" rx="6"></rect>
+              <rect class="c-bar" x="462" y="190" width="44" height="110" rx="6"></rect>
+              <line class="c-cap" x1="0" y1="96" x2="520" y2="96"></line>
+              <text class="c-label strong" x="0" y="84">GRID CAPACITY</text>
+            </svg>
+          </div>
+          <div>
+            <span class="card-tag">02 · EV Management</span>
+            <h2>지능형 전기차(EV) 관리</h2>
+            <p>전기차가 늘어날수록 충전 수요가 특정 시간과 장소에 몰려 전력망에 부담을 줍니다. 전기차의 이동과 충전 패턴을 학습하여 충전 수요를 예측하고, 충전 스케줄을 최적화해 수요를 분산시키는 지능형 관리 기술을 연구합니다.</p>
+            <ul class="chip-list"><li>Charging Demand</li><li>Scheduling</li><li>Peak Shaving</li><li>Mobility Data</li></ul>
+          </div>
+        </section>
+
+        <section class="app-detail reveal" id="vpp">
+          <div class="app-visual" aria-hidden="true">
+            <svg viewBox="0 0 520 330" preserveAspectRatio="xMidYMid meet">
+              <line class="c-link" x1="260" y1="165" x2="90" y2="70"></line><line class="c-link" x1="260" y1="165" x2="430" y2="70"></line>
+              <line class="c-link" x1="260" y1="165" x2="70" y2="230"></line><line class="c-link" x1="260" y1="165" x2="450" y2="230"></line>
+              <line class="c-link" x1="260" y1="165" x2="260" y2="300"></line><line class="c-link" x1="260" y1="165" x2="260" y2="30"></line>
+              <line class="c-flow" x1="90" y1="70" x2="260" y2="165"></line><line class="c-flow" x1="430" y1="70" x2="260" y2="165"></line>
+              <line class="c-flow" x1="260" y1="165" x2="450" y2="230"></line><line class="c-flow" x1="70" y1="230" x2="260" y2="165"></line>
+              <line class="c-flow" x1="260" y1="165" x2="260" y2="300"></line>
+              <circle class="c-node" cx="90" cy="70" r="24"></circle><text class="c-label strong" x="90" y="74" text-anchor="middle">PV</text>
+              <circle class="c-node" cx="430" cy="70" r="24"></circle><text class="c-label strong" x="430" y="74" text-anchor="middle">WIND</text>
+              <circle class="c-node" cx="70" cy="230" r="24"></circle><text class="c-label strong" x="70" y="234" text-anchor="middle">ESS</text>
+              <circle class="c-node" cx="450" cy="230" r="24"></circle><text class="c-label strong" x="450" y="234" text-anchor="middle">EV</text>
+              <circle class="c-node" cx="260" cy="300" r="22"></circle><text class="c-label strong" x="260" y="304" text-anchor="middle">HEAT</text>
+              <circle class="c-node" cx="260" cy="30" r="20"></circle><text class="c-label strong" x="260" y="34" text-anchor="middle">GRID</text>
+              <circle class="c-hub" cx="260" cy="165" r="44"></circle><text class="c-label strong" x="260" y="161" text-anchor="middle">VPP</text><text class="c-label" x="260" y="179" text-anchor="middle">DRL AGENT</text>
+            </svg>
+          </div>
+          <div>
+            <span class="card-tag">03 · Optimal Control</span>
+            <h2>강화학습 기반 가상발전소 · 섹터 커플링</h2>
+            <p>태양광, 풍력, 에너지저장장치, 전기차 등 흩어진 분산자원을 하나의 발전소처럼 묶어 운영하는 가상발전소(VPP)와, 전력·열·수송 부문을 연결해 에너지를 유연하게 주고받는 섹터 커플링을 심층강화학습으로 최적 제어하는 기술을 연구합니다.</p>
+            <ul class="chip-list"><li>Virtual Power Plant</li><li>Sector Coupling</li><li>Multi-agent RL</li><li>DER</li></ul>
+          </div>
+        </section>
+
+        <section class="content-section" style="margin-top:72px">
+          <h2>연구 추진 체계</h2>
+          <ol class="flow">
+            <li><strong>데이터</strong><p>발전·기상·수요·전기차·계통 데이터 수집과 정제</p></li>
+            <li><strong>AI 모델</strong><p>시계열 파운데이션 모델, GNN, 트랜스포머 기반 학습</p></li>
+            <li><strong>최적화·제어</strong><p>심층강화학습 기반 의사결정과 최적 제어</p></li>
+            <li><strong>실증·확산</strong><p>디지털 트윈과 현장 실증, 산학협력으로 확산</p></li>
+          </ol>
+        </section>
+      </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/components.js?v=202612091400"></script>
+  <script src="js/main.js?v=202612091400"></script>
+</body>
+</html>
